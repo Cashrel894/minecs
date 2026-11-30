@@ -1,0 +1,28 @@
+{
+  "description": "手雷",
+  "supported_items": "minecraft:snowball",
+  "slots": [
+    "hand"
+  ],
+  "effects": {
+    "minecraft:projectile_spawned": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "minecs:on_grenade"
+        }
+      }
+    ]
+  },
+  "anvil_cost": 1,
+  "max_level": 1,
+  "weight": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 10,
+    "per_level_above_first": 0
+  }
+}
