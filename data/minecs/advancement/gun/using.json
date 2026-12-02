@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "using_gun": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:periodic_tick": 4
+          }
+        },
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": "{\"minecs:gun\":1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "minecs:gun/on_use"
+  }
+}

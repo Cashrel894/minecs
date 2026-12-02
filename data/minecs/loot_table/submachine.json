@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_horse_armor",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:dyed_color": 1908001,
+                "minecraft:consumable": {
+                  "consume_seconds": 100000000,
+                  "animation": "bow",
+                  "sound": "minecraft:intentionally_empty",
+                  "has_consume_particles": false
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_custom_data",
+              "tag": "{\"minecs:gun\":1b}"
+            },
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "冲锋枪"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
