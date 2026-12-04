@@ -1,10 +1,10 @@
-execute store result score #cooldown minecs.temp run data get entity @s \
-SelectedItem.components."minecraft:custom_data"."minecs:gun".cooldown
-execute store result score #last_fire minecs.temp run data get entity @s \
-SelectedItem.components."minecraft:custom_data"."minecs:gun".last_fire
+execute store result score #cooldown minecs.temp run data get storage \
+minecs:temp gun.cooldown
+execute store result score #last_fire minecs.temp run data get storage \
+minecs:temp gun.last_fire
 
 execute \
-store result storage minecs:temp last_fire int 1.0 \
+store result storage minecs:temp new_last_fire int 1.0 \
 store result score #current_fire minecs.temp \
 run time query gametime
 
