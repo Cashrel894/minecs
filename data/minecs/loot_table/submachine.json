@@ -22,7 +22,13 @@
             },
             {
               "type": "minecraft:set_custom_data",
-              "tag": "{\"minecs:gun\":1b}"
+              "tag": {
+                "minecs:gun": {
+                  "damage": 3,
+                  "cooldown": 2,
+                  "last_fire": 0
+                }
+              }
             },
             {
               "type": "minecraft:set_name",
