@@ -8,7 +8,7 @@
           "type": "minecraft:item",
           "name": "minecraft:leather_horse_armor",
           "modifier": [
-            "minecs:gun/common",
+            "minecs:gun/fallback",
             {
               "type": "minecraft:set_components",
               "components": {
@@ -30,11 +30,8 @@
                   "body_damage": 2,
                   "legs_damage": 1,
                   "cooldown": 2,
-                  "last_fire": 0,
-                  "is_reloading": false,
                   "reloading_speed": 0.075,
-                  "consuming_speed": -0.0125,
-                  "scopable": false
+                  "consuming_speed": -0.0125
                 }
               }
             }

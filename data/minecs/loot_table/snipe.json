@@ -8,7 +8,7 @@
           "type": "minecraft:item",
           "name": "minecraft:spyglass",
           "modifier": [
-            "minecs:gun/common",
+            "minecs:gun/fallback",
             {
               "type": "minecraft:set_name",
               "target": "item_name",
@@ -24,8 +24,6 @@
                   "body_damage": 20,
                   "legs_damage": 10,
                   "cooldown": 60,
-                  "last_fire": 0,
-                  "is_reloading": false,
                   "reloading_speed": 0.05,
                   "consuming_speed": -0.5,
                   "scopable": true
