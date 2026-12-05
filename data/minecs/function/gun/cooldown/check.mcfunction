@@ -9,12 +9,12 @@ store result score #current_fire minecs.temp \
 run time query gametime
 
 execute if score #current_fire minecs.temp < #last_fire minecs.temp \
-run return run function minecs:gun/set_last_fire with storage minecs:temp
+run return run function minecs:gun/cooldown/set_last_fire with storage minecs:temp
 
 scoreboard players operation #elapsed minecs.temp = #current_fire minecs.temp
 scoreboard players operation #elapsed minecs.temp -= #last_fire minecs.temp
 
 execute if score #elapsed minecs.temp >= #cooldown minecs.temp \
-run return run function minecs:gun/set_last_fire with storage minecs:temp
+run return run function minecs:gun/cooldown/set_last_fire with storage minecs:temp
 
 return 0
