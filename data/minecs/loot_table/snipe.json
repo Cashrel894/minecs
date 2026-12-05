@@ -40,7 +40,8 @@
                   "cooldown": 60,
                   "reloading_speed": 0.05,
                   "consuming_speed": -0.5,
-                  "scopable": true
+                  "scopable": true,
+                  "fire_sound_func": "sound:snipe/fire"
                 }
               }
             }

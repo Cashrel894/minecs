@@ -14,7 +14,8 @@
           "is_reloading": false,
           "reloading_speed": 0.075,
           "consuming_speed": -0.0125,
-          "scopable": false
+          "scopable": false,
+          "fire_sound_func": "sound:submachine/fire"
         }
       }
     }
