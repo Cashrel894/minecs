@@ -43,7 +43,9 @@
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {
-                  "damage": 3,
+                  "head_damage": 4,
+                  "body_damage": 2,
+                  "legs_damage": 1,
                   "cooldown": 2,
                   "last_fire": 0,
                   "is_reloading": false,

@@ -1,0 +1,11 @@
+{
+  "type":"minecraft:entity_properties",
+  "entity":"this",
+  "predicate":{
+    "minecraft:distance":{
+      "x":{"min":0,"max":0.46875},
+      "z":{"min":0,"max":0.46875},
+      "y":{"min":0,"max":0.703125}
+    }
+  }
+}
