@@ -1,5 +1,5 @@
-# 每 tick 只做一件事：把“死过的玩家”的档位清零。
-#
-# 这就是“连杀”的定义——死一次，档位从 0 重新开始，
-# 下一次击杀又是 1 杀平调。
+# 每 tick 做两件事：
+#   ① 死过的玩家 → 档位清零（连杀中断）
+#   ② 正在播五杀旋律的玩家 → 推进旋律（note ≥ 1 表示还有音要播）
 execute as @a[scores={minecs.kill.deaths=1..}] run function minecs:kill/reset
+execute as @a[scores={minecs.kill.note=1..}] at @s run function minecs:kill/melody/tick
