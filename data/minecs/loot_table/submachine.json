@@ -17,7 +17,10 @@
                   "animation": "bow",
                   "sound": "minecraft:intentionally_empty",
                   "has_consume_particles": false
-                }
+                },
+                "max_stack_size": 1,
+                "minecraft:max_damage": 10000,
+                "minecraft:damage": 0
               }
             },
             {
@@ -26,7 +29,10 @@
                 "minecs:gun": {
                   "damage": 3,
                   "cooldown": 2,
-                  "last_fire": 0
+                  "last_fire": 0,
+                  "is_reloading": false,
+                  "reloading_speed": 0.1,
+                  "consuming_speed": -0.0125
                 }
               }
             },
