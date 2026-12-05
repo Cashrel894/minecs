@@ -1,5 +1,6 @@
 {
   "values": [
-    "minecs:load"
+    "minecs:load",
+    "minecs:kill/load"
   ]
 }

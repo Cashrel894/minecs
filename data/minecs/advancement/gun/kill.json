@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "gun_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:player"
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "#minecs:gun_damage",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "minecs:kill/on_kill"
+  }
+}
