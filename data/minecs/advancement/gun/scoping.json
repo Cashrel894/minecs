@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "scoping": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:spyglass",
+          "predicates": {
+            "minecraft:custom_data": {
+              "minecs:gun": {
+                "scopable": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "minecs:gun/trigger/on_scoping"
+  }
+}
