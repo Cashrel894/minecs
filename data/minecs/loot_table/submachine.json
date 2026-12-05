@@ -11,16 +11,32 @@
             {
               "type": "minecraft:set_components",
               "components": {
-                "minecraft:dyed_color": 1908001,
                 "minecraft:consumable": {
                   "consume_seconds": 100000000,
                   "animation": "bow",
                   "sound": "minecraft:intentionally_empty",
                   "has_consume_particles": false
                 },
+                "use_effects": {
+                  "speed_multiplier": 1.0,
+                  "can_sprint": true
+                },
                 "max_stack_size": 1,
                 "minecraft:max_damage": 10000,
                 "minecraft:damage": 0
+              }
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:dyed_color": 1908001
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "冲锋枪"
               }
             },
             {
@@ -31,16 +47,9 @@
                   "cooldown": 2,
                   "last_fire": 0,
                   "is_reloading": false,
-                  "reloading_speed": 0.1,
+                  "reloading_speed": 0.075,
                   "consuming_speed": -0.0125
                 }
-              }
-            },
-            {
-              "type": "minecraft:set_name",
-              "target": "item_name",
-              "name": {
-                "text": "冲锋枪"
               }
             }
           ]
