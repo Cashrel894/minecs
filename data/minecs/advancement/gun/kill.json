@@ -4,13 +4,17 @@
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
         "entity": {
-          "type": "minecraft:player"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:player"
+          }
         },
         "killing_blow": {
           "tags": [
             {
-              "id": "#minecs:gun_damage",
-              "expected": true
+              "expected": true,
+              "id": "#minecs:gun_damage"
             }
           ]
         }
