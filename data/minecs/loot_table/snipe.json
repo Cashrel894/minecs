@@ -17,6 +17,20 @@
               }
             },
             {
+              "type": "set_components",
+              "components": {
+                "item_model": "diamond_horse_armor"
+              }
+            },
+            {
+              "type": "set_components",
+              "components": {
+                "use_cooldown": {
+                  "seconds": 3
+                }
+              }
+            },
+            {
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {
