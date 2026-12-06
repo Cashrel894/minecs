@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecs:gun/ammo/tick",
-    "minecs:gun/scope/tick"
+    "minecs:gun/ammo/tick"
   ]
 }

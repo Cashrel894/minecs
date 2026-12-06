@@ -26,7 +26,7 @@
               "type": "set_components",
               "components": {
                 "use_cooldown": {
-                  "seconds": 3
+                  "seconds": 1
                 }
               }
             },
@@ -34,10 +34,10 @@
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {
-                  "head_damage": 40,
-                  "body_damage": 20,
-                  "legs_damage": 10,
-                  "cooldown": 60,
+                  "head_damage": 80,
+                  "body_damage": 40,
+                  "legs_damage": 20,
+                  "cooldown": 20,
                   "reloading_speed": 0.05,
                   "consuming_speed": -0.5,
                   "scopable": true,

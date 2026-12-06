@@ -12,11 +12,22 @@
               }
             }
           }
+        },
+        "player": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type_specific/player": {
+              "input": {
+                "sprint": true
+              }
+            }
+          }
         }
       }
     }
   },
   "rewards": {
-    "function": "minecs:gun/trigger/on_scoping"
+    "function": "minecs:gun/trigger/on_scope_shooting"
   }
 }
