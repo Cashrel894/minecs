@@ -2,7 +2,7 @@ execute if items entity @s weapon.mainhand \
 *[damage~{durability: 0}] \
 run return 0
 
-execute if function minecs:gun/ammo/get_reloading \
+execute if function minecs:gun/mods/ammo/get_reloading \
 run return 0
 
 return 1

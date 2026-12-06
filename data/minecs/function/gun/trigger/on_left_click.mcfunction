@@ -1,1 +1,1 @@
-function minecs:gun/ammo/set_reloading { "is_reloading": 1 }
+function minecs:gun/mods/ammo/set_reloading { "is_reloading": 1 }

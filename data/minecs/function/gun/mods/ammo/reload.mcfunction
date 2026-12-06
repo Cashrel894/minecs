@@ -1,5 +1,5 @@
 execute if items entity @s weapon.mainhand *[damage~{damage: 0}] \
-run return run function minecs:gun/ammo/set_reloading { "is_reloading": 0 }
+run return run function minecs:gun/mods/ammo/set_reloading { "is_reloading": 0 }
 
 $item modify entity @s weapon.mainhand { \
   type: "set_damage", \

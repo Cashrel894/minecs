@@ -13,7 +13,7 @@ run time query gametime
 
 # if #current_fire < #last_fire then check passes
 execute if score #current_fire minecs.temp < #last_fire minecs.temp \
-run return run function minecs:gun/cooldown/set_last_fire with storage minecs:temp
+run return run function minecs:gun/mods/cooldown/set_last_fire with storage minecs:temp
 
 # #elapsed = #current_fire - #last_fire
 scoreboard players operation #elapsed minecs.temp = #current_fire minecs.temp
@@ -21,7 +21,7 @@ scoreboard players operation #elapsed minecs.temp -= #last_fire minecs.temp
 
 # if #elapsed >= #cooldown then check passes
 execute if score #elapsed minecs.temp >= #cooldown minecs.temp \
-run return run function minecs:gun/cooldown/set_last_fire with storage minecs:temp
+run return run function minecs:gun/mods/cooldown/set_last_fire with storage minecs:temp
 
 # check fails
 return 0

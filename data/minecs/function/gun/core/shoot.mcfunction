@@ -6,13 +6,13 @@ execute unless items entity @s weapon.mainhand \
 data modify storage minecs:temp gun set from entity @s \
 SelectedItem.components."minecraft:custom_data"."minecs:gun"
 
-execute unless function minecs:gun/ammo/check run return fail
-execute unless function minecs:gun/cooldown/check run return fail
-function minecs:gun/ammo/consume with storage minecs:temp gun
+execute unless function minecs:gun/mods/ammo/check run return fail
+execute unless function minecs:gun/mods/cooldown/check run return fail
+function minecs:gun/mods/ammo/consume with storage minecs:temp gun
 
 tag @s add minecs-shooter
 
-execute at @s run function minecs:gun/sound/fire with storage minecs:temp gun
+execute at @s run function minecs:gun/mods/sound/fire with storage minecs:temp gun
 execute at @s anchored eyes run function minecs:gun/core/raycast/start
 
 tag @s remove minecs-shooter
