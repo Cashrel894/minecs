@@ -2,7 +2,7 @@ particle minecraft:block{block_state: {id: "minecraft:red_concrete"}} \
 ~ ~ ~ 0.1 0.1 0.1 0.15 15 force
 
 execute if entity @s[type=minecraft:player] run \
-return run function minecs:gun/core/hit/hit_player with storage minecs:temp gun
+return run function minecs:gun/mods/hit/player with storage minecs:temp gun
 
 $damage @s $(body_damage) minecs:gunshot \
 by @p[tag=minecs-shooter] from @p[tag=minecs-shooter]
