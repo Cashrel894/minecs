@@ -41,7 +41,7 @@
                   "reloading_speed": 0.05,
                   "consuming_speed": -0.5,
                   "scopable": true,
-                  "fire_sound_func": "sound:snipe/fire"
+                  "fire_sound_func": "assets:sound/snipe/fire"
                 }
               }
             }
