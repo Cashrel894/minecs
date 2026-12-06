@@ -1,4 +1,3 @@
-# Mod hook #5: hit_entity
-function minecs:gun/hooks/on_hit_entity
+function minecs:gun/mods/hitbox/hit_entity with storage minecs:temp gun
 
 return 1

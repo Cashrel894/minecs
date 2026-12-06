@@ -1,1 +1,0 @@
-function minecs:gun/mods/hit/entity with storage minecs:temp gun
