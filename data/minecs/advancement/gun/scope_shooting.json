@@ -28,6 +28,6 @@
     }
   },
   "rewards": {
-    "function": "minecs:gun/trigger/on_scope_shooting"
+    "function": "minecs:gun/triggers/on_scope_shooting"
   }
 }

@@ -1,0 +1,1 @@
+function minecs:gun/mods/hit/block

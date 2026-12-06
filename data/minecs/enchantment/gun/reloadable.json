@@ -18,7 +18,7 @@
       {
         "effect": {
           "type": "minecraft:run_function",
-          "function": "minecs:gun/trigger/on_left_click"
+          "function": "minecs:gun/triggers/on_left_click"
         }
       }
     ]

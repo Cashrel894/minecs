@@ -16,6 +16,6 @@
     }
   },
   "rewards": {
-    "function": "minecs:gun/trigger/on_use"
+    "function": "minecs:gun/triggers/on_use"
   }
 }
