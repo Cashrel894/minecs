@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecs:gun/load"
+    "minecs:load"
   ]
 }
