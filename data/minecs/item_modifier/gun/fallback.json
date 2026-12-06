@@ -15,7 +15,8 @@
           "reloading_speed": 0.075,
           "consuming_speed": -0.0125,
           "scopable": false,
-          "fire_sound_func": "assets:sound/submachine/fire"
+          "fire_sound_func": "assets:sound/submachine/fire",
+          "bullet_trail": false
         }
       }
     }
