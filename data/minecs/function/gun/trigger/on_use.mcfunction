@@ -2,4 +2,4 @@
 
 advancement revoke @s only minecs:gun/using
 
-function minecs:gun/shoot
+function minecs:gun/core/shoot

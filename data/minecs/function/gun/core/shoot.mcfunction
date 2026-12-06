@@ -13,6 +13,6 @@ function minecs:gun/ammo/consume with storage minecs:temp gun
 tag @s add minecs-shooter
 
 execute at @s run function minecs:gun/sound/fire with storage minecs:temp gun
-execute at @s anchored eyes run function minecs:gun/raycast/start
+execute at @s anchored eyes run function minecs:gun/core/raycast/start
 
 tag @s remove minecs-shooter
