@@ -1,1 +1,0 @@
-$scoreboard players set @s minecs.lag_mticks $(mticks)

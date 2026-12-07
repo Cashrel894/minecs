@@ -1,5 +1,8 @@
 execute as @e[dx=0, dy=0, dz=0] \
-if function minecs:gun/mods/hitbox/in_hitbox \
-run return run function minecs:gun/mods/hitbox/hit_entity
+positioned ~-1 ~-1 ~-1 \
+if entity @s[tag=!minecs-shooter] \
+if entity @s[dx=0, dy=0, dz=0] \
+positioned ~1 ~1 ~1 \
+run return run function minecs:gun/mods/hitbox/hit_entity_and_return
 
 return 0
