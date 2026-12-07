@@ -1,0 +1,1 @@
+$data remove storage minecs:lag history."$(UUID)"[-1]

@@ -1,0 +1,1 @@
+function minecs:gun/mods/lag/history/pop_by_uuid with entity @s

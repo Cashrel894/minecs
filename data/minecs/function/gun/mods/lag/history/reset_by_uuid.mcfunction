@@ -1,0 +1,1 @@
+$data modify storage minecs:lag history."$(UUID)" set value []
