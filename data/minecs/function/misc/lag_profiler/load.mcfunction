@@ -1,0 +1,1 @@
+scoreboard objectives add minecs.lag_profiler dummy

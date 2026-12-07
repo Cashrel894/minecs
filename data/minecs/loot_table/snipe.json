@@ -23,14 +23,6 @@
               }
             },
             {
-              "type": "set_components",
-              "components": {
-                "use_cooldown": {
-                  "seconds": 1
-                }
-              }
-            },
-            {
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {

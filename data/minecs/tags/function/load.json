@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "minecs:load"
+    "minecs:load",
+    "minecs:misc/lag_profiler/load",
+    "minecs:gun/mods/hitbox/load"
   ]
 }

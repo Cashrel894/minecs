@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "minecs:gun/mods/ammo/tick"
+    "minecs:gun/mods/ammo/tick",
+    "minecs:misc/lag_profiler/tick"
   ]
 }

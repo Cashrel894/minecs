@@ -1,0 +1,1 @@
+kill @e[tag=minecs-lag-profiler]
