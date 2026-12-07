@@ -1,2 +1,2 @@
 $return run execute positioned ~$(x) ~$(y) ~$(z) \
-run function minecs:gun/mods/hitbox/in_hitbox
+run function minecs:gun/mods/hitbox/check_one
