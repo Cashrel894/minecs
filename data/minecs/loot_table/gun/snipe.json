@@ -24,13 +24,28 @@
               }
             },
             {
+              "type": "set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:attack_damage",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "hand",
+                  "operation": "add_value",
+                  "amount": 39
+                },
+                {
+                  "attribute": "minecraft:attack_speed",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "hand",
+                  "operation": "add_value",
+                  "amount": -3
+                }
+              ]
+            },
+            {
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {
-                  "head_damage": 80,
-                  "body_damage": 40,
-                  "legs_damage": 20,
-                  "cooldown": 20,
                   "reloading_speed": 0.05,
                   "consuming_speed": -0.5,
                   "scopable": true,
