@@ -1,1 +1,1 @@
-function minecs:gun/mods/lag/history/reset_by_uuid with entity @s
+function minecs:gun/mods/lag/history/_reset_by_uuid with entity @s

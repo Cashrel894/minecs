@@ -1,6 +1,6 @@
 function minecs:misc/lag_profiler/clean
 summon minecraft:marker ~ ~ ~ {Tags:["minecs-lag-profiler"]}
 
-function minecs:misc/lag_profiler/summon { head: "player_head" }
+function minecs:misc/lag_profiler/_summon { head: "player_head" }
 
-$schedule function minecs:misc/lag_profiler/launch_second $(ticks)t
+$schedule function minecs:misc/lag_profiler/_launch_second $(ticks)t

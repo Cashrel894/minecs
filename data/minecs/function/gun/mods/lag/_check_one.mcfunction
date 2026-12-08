@@ -31,4 +31,4 @@ compute default float \
     right: {type: "minecraft:storage", storage: "minecs:temp", path: "lag.pre_pos[2]"} \
 }
 
-return run function minecs:gun/mods/lag/check_one_offset with storage minecs:temp lag.delta
+return run function minecs:gun/mods/lag/_check_one_offset with storage minecs:temp lag.delta

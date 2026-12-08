@@ -1,1 +1,1 @@
-function minecs:gun/mods/lag/history/pop_by_uuid with entity @s
+function minecs:gun/mods/lag/history/_pop_by_uuid with entity @s
