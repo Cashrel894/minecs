@@ -4,7 +4,7 @@ data modify storage minecs:temp lag.cur_pos set from entity @s Pos
 data remove storage minecs:temp lag.pre_pos
 function minecs:gun/mods/lag/history/rewind with storage minecs:temp args
 execute unless data storage minecs:temp lag.pre_pos \
-run return run function minecs:gun/mods/hitbox/check_one
+run return run function minecs:gun/mods/collision/check_one
 
 # Compute delta = cur_pos - pre_pos
 data modify storage minecs:temp lag.delta.x set \

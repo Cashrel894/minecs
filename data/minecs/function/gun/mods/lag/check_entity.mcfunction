@@ -6,7 +6,7 @@ if function minecs:gun/mods/lag/_check_one \
 run return 1
 
 execute as @e[tag=!minecs-lag-tracking, tag=!minecs-shooter, distance=..3] \
-if function minecs:gun/mods/hitbox/check_one \
+if function minecs:gun/mods/collision/check_one \
 run return 1
 
 return 0
