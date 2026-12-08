@@ -1,6 +1,6 @@
 {
   "description": "换弹",
-  "supported_items": [],
+  "supported_items": "#minecs:gun",
   "weight": 1,
   "max_level": 1,
   "min_cost": {
@@ -12,7 +12,9 @@
     "per_level_above_first": 0
   },
   "anvil_cost": 1,
-  "slots": ["mainhand"],
+  "slots": [
+    "hand"
+  ],
   "effects": {
     "minecraft:post_piercing_attack": [
       {
