@@ -5,9 +5,9 @@ execute if entity @s[tag=minecs-moving-target] \
 run scoreboard players add @p[tag=minecs-shooter] minecs.shoot 1
 
 execute if entity @s[type=minecraft:player] run \
-return run function minecs:gun/mods/hit/_hit_player with storage minecs:temp gun
+return run function minecs:gun/mods/hit/_hit_player with storage minecs:temp gun.damage
 
-$damage @s $(body_damage) minecs:gunshot \
+$damage @s $(base) minecs:gun/gunshot \
 by @p[tag=minecs-shooter] from @p[tag=minecs-shooter]
 
 return 1
