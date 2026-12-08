@@ -11,9 +11,10 @@
             "minecs:gun/fallback",
             {
               "type": "minecraft:set_name",
-              "target": "item_name",
+              "target": "custom_name",
               "name": {
-                "text": "巴雷特"
+                "text": "巴雷特",
+                "italic": false
               }
             },
             {
