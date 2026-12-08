@@ -6,11 +6,11 @@
         "item": {
           "items": "minecraft:spyglass",
           "predicates": {
-            "minecraft:custom_data": {
-              "minecs:gun": {
-                "scopable": true
+            "minecraft:enchantments": [
+              {
+                "enchantments": "minecs:gun/scopable"
               }
-            }
+            ]
           }
         },
         "player": {

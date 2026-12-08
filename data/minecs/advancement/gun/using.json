@@ -5,11 +5,11 @@
       "conditions": {
         "item": {
           "predicates": {
-            "minecraft:custom_data": {
-              "minecs:gun": {
-                "scopable": false
+            "minecraft:enchantments": [
+              {
+                "enchantments": "minecs:gun/shootable"
               }
-            }
+            ]
           }
         }
       }

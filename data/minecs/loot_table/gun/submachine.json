@@ -43,6 +43,13 @@
               ]
             },
             {
+              "type": "set_enchantments",
+              "enchantments": {
+                "minecs:gun/shootable": 1
+              },
+              "add": false
+            },
+            {
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {
