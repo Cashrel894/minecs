@@ -1,1 +1,1 @@
-dialog show @s minecs:lag
+dialog show @s minecs:gun/lag

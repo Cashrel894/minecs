@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "minecs:gunshot"
+    "minecs:gun/gunshot"
   ]
 }
