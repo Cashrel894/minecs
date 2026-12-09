@@ -1,0 +1,1 @@
+$execute rotated ~$(yaw) ~$(pitch) run function minecs:gun/hooks/raycast_modifiers/continue

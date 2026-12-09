@@ -1,0 +1,12 @@
+{
+  "type": "mul",
+  "inputs": [
+    "minecs:gun/normal",
+    {
+      "type": "storage",
+      "storage": "minecs:temp",
+      "path": "gun.spread_sd",
+      "fallback": 0.0
+    }
+  ]
+}
