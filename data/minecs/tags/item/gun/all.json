@@ -1,0 +1,6 @@
+{
+  "values": [
+    "#minecs:gun/shootable",
+    "#minecs:gun/scopable"
+  ]
+}

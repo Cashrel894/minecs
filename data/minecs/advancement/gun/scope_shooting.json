@@ -4,14 +4,7 @@
       "trigger": "minecraft:using_item",
       "conditions": {
         "item": {
-          "items": "minecraft:spyglass",
-          "predicates": {
-            "minecraft:enchantments": [
-              {
-                "enchantments": "minecs:gun/scopable"
-              }
-            ]
-          }
+          "items": "#minecs:gun/scopable"
         },
         "player": {
           "type": "entity_properties",

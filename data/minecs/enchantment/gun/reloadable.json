@@ -1,6 +1,6 @@
 {
   "description": "换弹",
-  "supported_items": "#minecs:gun",
+  "supported_items": "#minecs:gun/all",
   "weight": 1,
   "max_level": 1,
   "min_cost": {

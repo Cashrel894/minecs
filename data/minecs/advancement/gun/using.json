@@ -4,13 +4,7 @@
       "trigger": "minecraft:using_item",
       "conditions": {
         "item": {
-          "predicates": {
-            "minecraft:enchantments": [
-              {
-                "enchantments": "minecs:gun/shootable"
-              }
-            ]
-          }
+          "items": "#minecs:gun/shootable"
         }
       }
     }
