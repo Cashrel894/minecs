@@ -43,13 +43,19 @@
               ]
             },
             {
+              "type": "set_enchantments",
+              "enchantments": {
+                "minecs:gun/trailing": 1
+              },
+              "add": false
+            },
+            {
               "type": "minecraft:set_custom_data",
               "tag": {
                 "minecs:gun": {
                   "reloading_speed": 0.05,
                   "consuming_speed": -0.5,
-                  "fire_sound_func": "assets:sound/snipe/fire",
-                  "bullet_trail": true
+                  "fire_sound_func": "assets:sound/snipe/fire"
                 }
               }
             }

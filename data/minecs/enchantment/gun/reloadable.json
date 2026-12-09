@@ -13,7 +13,7 @@
   },
   "anvil_cost": 1,
   "slots": [
-    "hand"
+    "mainhand"
   ],
   "effects": {
     "minecraft:post_piercing_attack": [
