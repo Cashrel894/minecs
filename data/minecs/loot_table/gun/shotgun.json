@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_horse_armor",
+          "modifier": [
+            "minecs:gun/fallback",
+            {
+              "type": "minecraft:set_name",
+              "target": "custom_name",
+              "name": {
+                "text": "霰弹枪",
+                "italic": false
+              }
+            },
+            {
+              "type": "set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:attack_damage",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "hand",
+                  "operation": "add_value",
+                  "amount": 4
+                },
+                {
+                  "attribute": "minecraft:attack_speed",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "hand",
+                  "operation": "add_value",
+                  "amount": -3.5
+                }
+              ]
+            },
+            {
+              "type": "set_enchantments",
+              "enchantments": {
+                "minecs:gun/barrage": 3
+              },
+              "add": false
+            },
+            {
+              "type": "minecraft:set_custom_data",
+              "tag": {
+                "minecs:gun": {
+                  "reloading_speed": 0.025,
+                  "consuming_speed": -0.25,
+                  "fire_sound_func": "assets:sound/snipe/fire",
+                  "spread_sd": 3.7
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
