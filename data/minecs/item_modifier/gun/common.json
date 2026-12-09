@@ -21,6 +21,13 @@
           "deals_knockback": false
         },
         "minecraft:minimum_attack_charge": 0.0,
+        "attack_range": {
+          "min_reach": 0,
+          "max_reach": 0,
+          "min_creative_reach": 0,
+          "max_creative_reach": 0,
+          "hitbox_margin": 0
+        },
         "enchantments": {
           "minecs:gun/reloading": 1
         },
