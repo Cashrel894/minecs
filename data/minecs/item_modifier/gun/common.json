@@ -22,7 +22,7 @@
         },
         "minecraft:minimum_attack_charge": 0.0,
         "enchantments": {
-          "minecs:gun/reloadable": 1
+          "minecs:gun/reloading": 1
         },
         "attack_animation": {
           "type": "none",
