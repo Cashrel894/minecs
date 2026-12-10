@@ -7,3 +7,4 @@ particle minecraft:small_flame \
 execute at @s run function minecs:gun/mods/sound/fire with storage minecs:temp gun
 
 function minecs:gun/mods/exposure/try_expose
+function minecs:gun/mods/recoil/try_recoil
