@@ -5,4 +5,5 @@ execute unless items entity @s weapon.mainhand \
 function minecs:gun/hooks/on_prepare
 
 # Add position and rotation to command context
-execute at @s anchored eyes run function minecs:gun/core/precheck
+execute at @s anchored eyes positioned ^ ^ ^ \
+run function minecs:gun/core/precheck
