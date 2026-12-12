@@ -5,6 +5,7 @@
     "minecs:misc/lag_profiler/load",
     "minecs:gun/mods/hit/load",
     "minecs:gun/mods/lag/load",
-    "minecs:gun/mods/collision/load"
+    "minecs:gun/mods/collision/load",
+    "minecs:kill/load"
   ]
 }

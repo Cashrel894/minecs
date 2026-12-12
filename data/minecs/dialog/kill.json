@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "击杀音效",
+  "external_title": "击杀音效",
+  "columns": 2,
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": "选择你击杀音效"
+    }
+  ],
+  "actions": [
+    {
+      "label": "钟 + 电子",
+      "tooltip": "bell + bit",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function minecs:kill/preset/1"
+      }
+    },
+    {
+      "label": "钟",
+      "tooltip": "bell ",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function minecs:kill/preset/2"
+      }
+    },
+    {
+      "label": "紫水晶",
+      "tooltip": "amethyst chime",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function minecs:kill/preset/3"
+      }
+    },
+    {
+      "label": "经验球",
+      "tooltip": "experience orb",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function minecs:kill/preset/4"
+      }
+    },
+    {
+      "label": "查看当前设置",
+      "tooltip": "在聊天栏显示当前预设",
+      "width": 160,
+      "action": {
+        "type": "run_command",
+        "command": "/function minecs:kill/preset/list"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 160
+  }
+}
