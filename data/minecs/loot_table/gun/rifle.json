@@ -43,7 +43,7 @@
                   "reloading_speed": 0.1,
                   "consuming_speed": -0.025,
                   "fire_sound_func": "assets:sound/submachine/fire",
-                  "spread_sd": 0.73
+                  "spread_sd": 0.5
                 }
               }
             }
