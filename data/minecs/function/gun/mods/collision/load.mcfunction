@@ -15,4 +15,5 @@ summon minecraft:rabbit 0 0 0 { \
   active_effects: [ {id: "minecraft:invisibility", duration: -1, show_particles: false }], \
   Team: "minecs.no_collision", \
   PersistenceRequired: true, \
+  DeathLootTable: "minecs:empty", \
 }
