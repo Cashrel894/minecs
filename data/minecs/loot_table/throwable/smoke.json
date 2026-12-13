@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snowball",
+          "modifier": [
+            {
+              "type": "set_enchantments",
+              "enchantments": {
+                "minecs:throwable/throwable": 1
+              },
+              "add": true
+            },
+            {
+              "type": "minecraft:set_name",
+              "target": "custom_name",
+              "name": {
+                "text": "烟雾弹",
+                "italic": false
+              }
+            },
+            {
+              "type": "set_components",
+              "components": {
+                "minecraft:item_model": "minecraft:breeze_spawn_egg"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

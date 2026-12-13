@@ -1,0 +1,1 @@
+scoreboard objectives add minecs.projectile_alive dummy
