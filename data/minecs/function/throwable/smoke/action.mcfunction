@@ -1,9 +1,6 @@
-execute if score @s minecs.projectile_alive matches 60..360 \
+execute if score @s minecs.projectile_alive matches 40 \
 run return run \
-particle minecraft:poof ~ ~ ~ \
-2.0 2.0 2.0 0.01 100 force @a
+attribute @s minecraft:scale base set 1.5
 
-execute if score @s minecs.projectile_alive matches ..60 \
-run return fail
-
-kill @s
+execute if score @s minecs.projectile_alive matches 340.. \
+run kill @s

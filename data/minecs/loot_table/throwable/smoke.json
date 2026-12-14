@@ -26,7 +26,7 @@
             {
               "type": "set_components",
               "components": {
-                "minecraft:item_model": "minecraft:breeze_spawn_egg"
+                "minecraft:item_model": "minecraft:happy_ghast_spawn_egg"
               }
             }
           ]
