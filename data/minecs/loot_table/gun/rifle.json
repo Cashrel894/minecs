@@ -25,7 +25,7 @@
                   "id": "minecraft:base_attack_damage",
                   "slot": "hand",
                   "operation": "add_value",
-                  "amount": 3
+                  "amount": 4
                 },
                 {
                   "attribute": "minecraft:attack_speed",
