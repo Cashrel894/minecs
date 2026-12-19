@@ -20,7 +20,7 @@
       {
         "effect": {
           "type": "minecraft:run_function",
-          "function": "minecs:throwable/dispatch"
+          "function": "minecs:throwable/on_throwable"
         }
       }
     ]

@@ -1,3 +1,2 @@
-function minecs:throwable/smoke/summon
-function minecs:throwable/init_motion
-kill @s
+execute if data storage minecs:temp throwable.smoke \
+run return run function minecs:throwable/smoke/summon
