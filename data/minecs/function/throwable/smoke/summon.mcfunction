@@ -12,6 +12,9 @@ summon minecraft:ghast ~ ~ ~ { \
     { id: "minecraft:follow_range", base: 0 }, \
     { id: "minecraft:step_height", base: 0 }, \
   ], \
+  active_effects: [ \
+    { id: "minecraft:invisibility", duration: 1, show_particles: false }, \
+  ], \
   Invulnerable: true, \
   Team: "minecs.no_collision", \
   CanPickUpLoot: false, \
